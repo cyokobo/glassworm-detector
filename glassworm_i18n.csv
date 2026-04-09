@@ -1,0 +1,714 @@
+﻿#LANG_NAME,日本語,English,Español,中文(简体),
+#LANG_CODE,ja,en,es,zh,
+KEY,JA,EN,ES,ZH,LANG5
+UI_TITLE_MAIN,グラスワーム検出ツール  {version}  - バイナリ対応版,Glassworm Detector {version} - Binary Edition,Detector Glassworm {version} - Edición Binaria,Glassworm检测工具 {version} - 二进制版,
+UI_TITLE_BAR,グラスワーム検出ツール  {version}   -  ソースコード / exe / dll 対応,Glassworm Detector {version}  -  Source / exe / dll Support,Detector Glassworm {version} - Fuente / exe / dll,Glassworm检测工具 {version} - 源码 / exe / dll 支持,
+UI_TITLE_HELP,グラスワーム検出ツール - ヘルプ,Glassworm Detector - Help,Detector Glassworm - Ayuda,Glassworm检测工具 - 帮助,
+UI_SCAN_TARGET,スキャン対象:,Scan Target:,Objetivo de escaneo:,扫描目标：,
+UI_FOLDER_BTN,フォルダ,Folder,Carpeta,文件夹,
+UI_FILE_BTN,ファイル,File,Archivo,文件,
+UI_SCAN_START,スキャン開始,Start Scan,Iniciar Escaneo,开始扫描,
+UI_CSV_OUTPUT,CSV出力先:,CSV Output:,Salida CSV:,CSV输出：,
+UI_FILE_SIZE_LIMIT,1ファイルの上限サイズ:,Max File Size:,Tamaño máx. por archivo:,单文件上限大小：,
+UI_FILE_SIZE_UNIT,MB  (大きいファイルはスキップされます),MB  (Larger files will be skipped),MB  (Archivos más grandes serán omitidos),MB（超出大小的文件将被跳过）,
+UI_CSV_HINT,(未指定の場合はスキャン対象フォルダに保存),"(If unspecified, saved to scan target folder)","(Si no se especifica, se guarda en la carpeta del objetivo)",（未指定时保存至扫描目标文件夹）,
+UI_BADGE_LABEL,対応形式:,Supported Formats:,Formatos soportados:,支持格式：,
+UI_BADGE_BINARY,.exe .dll .sys,.exe .dll .sys,.exe .dll .sys,.exe .dll .sys,
+UI_BADGE_SOURCE,.py .js .ts .go .c .cpp ...,.py .js .ts .go .c .cpp ...,.py .js .ts .go .c .cpp ...,.py .js .ts .go .c .cpp ...,
+UI_STAT_DANGER,危険 - 双方向制御,Danger - BiDi Control,Peligro - Control BiDi,危险 - 双向控制,
+UI_STAT_WARNING,注意 - ゼロ幅文字,Warning - Zero Width,Advertencia - Ancho Cero,注意 - 零宽字符,
+UI_STAT_INFO,情報 - 同形異字候補,Info - Homoglyph,Info - Homógrafo,信息 - 同形字,
+UI_STAT_FILES,スキャン済みファイル,Scanned Files,Archivos Escaneados,已扫描文件,
+UI_PROG_TOTAL,全体:,Total:,Total:,总体：,
+UI_PROG_CURRENT,現在:,Current:,Actual:,当前：,
+UI_PROG_DONE,完了,Done,Completado,完成,
+UI_PROG_SCANNING,処理中: {filename},Processing: {filename},Procesando: {filename},处理中：{filename},
+COL_SEVERITY,深刻度,Severity,Severidad,严重度,
+COL_TYPE,種類,Type,Tipo,类型,
+COL_FILE,ファイル,File,Archivo,文件,
+COL_LOCATION,位置,Location,Ubicación,位置,
+COL_CODEPOINT,コードポイント,Code Point,Punto de Código,码位,
+COL_NAME,文字名,Char Name,Nombre del Carácter,字符名,
+COL_METHOD,解析方法,Method,Método,解析方法,
+COL_CONTEXT,該当箇所,Context,Contexto,上下文,
+COL_PREDICTED,表示予想,Predicted,Predicho,预测显示,
+COL_HASH,ハッシュ ({mode}),Hash ({mode}),Hash ({mode}),哈希 ({mode}),
+UI_TABLE_HINT,行をダブルクリックすると該当カテゴリのヘルプを表示します,Double-click a row to show related help,Doble clic en una fila para mostrar ayuda relacionada,双击行可显示相关帮助,
+UI_FILTER_LABEL,絞込:,Filter:,Filtrar:,过滤：,
+UI_FILTER_SEV,深刻度:,Severity:,Severidad:,严重度：,
+UI_FILTER_ALL,すべて,All,Todos,全部,
+UI_FILTER_CLEAR,クリア,Clear,Limpiar,清除,
+UI_FILTER_COUNT,{shown} / {total} 件表示中,{shown} / {total} rows shown,{shown} / {total} filas mostradas,显示 {shown} / {total} 条,
+UI_HASH_LABEL,ハッシュ:,Hash:,Hash:,哈希：,
+UI_STOP_BTN,スキャン停止,Stop Scan,Detener Escaneo,停止扫描,
+UI_EXPORT_BTN,CSVエクスポート,Export CSV,Exportar CSV,导出CSV,
+UI_HELP_BTN,? ヘルプ,? Help,? Ayuda,？帮助,
+UI_HELP_CATEGORY,カテゴリ選択,Category,Categoría,分类,
+UI_HELP_OVERVIEW,概要 - 検出結果の見方,Overview - How to Read Results,Resumen - Cómo Leer Resultados,概述 - 如何阅读结果,
+UI_HELP_CTRL_CHARS,表示予想の記号説明 [RLO][FSI]...,Symbol Guide [RLO][FSI]...,Guía de Símbolos [RLO][FSI]...,符号说明 [RLO][FSI]...,
+UI_HELP_ACTION,対応レベル: {level},Action Level: {level},Nivel de Acción: {level},操作级别：{level},
+UI_HELP_TITLE_BAR,検出結果の見方とアクションガイド,Result Guide & Action Reference,Guía de Resultados y Referencia de Acciones,检测结果说明与处置指南,
+MSG_SCANNING,スキャン中...,Scanning...,Escaneando...,扫描中...,
+MSG_STOPPING,停止中... 現在のファイルの処理完了後に停止します,Stopping... Will stop after current file completes,Deteniendo... Se detendrá después del archivo actual,正在停止...将在当前文件完成后停止,
+MSG_DONE,完了{stopped} - 総検出: {total}件 (要確認: {real}件{fp_note}),Done{stopped} - Total: {total} ({real} to review{fp_note}),Completado{stopped} - Total: {total} ({real} a revisar{fp_note}),完成{stopped} - 总计：{total}（{real}条需确认{fp_note}）,
+MSG_CSV_DONE,CSV保存完了: {path},CSV saved: {path},CSV guardado: {path},CSV已保存：{path},
+MSG_CSV_HINT_SAVING,保存先: {path},Save to: {path},Guardando en: {path},保存至：{path},
+DLG_NO_TARGET,未選択,Not Selected,No Seleccionado,未选择,
+DLG_NO_TARGET_MSG,有効なパスを選択してください,Please select a valid path,Por favor seleccione una ruta válida,请选择有效路径,
+DLG_NO_DATA,情報,Info,Información,提示,
+DLG_NO_DATA_MSG,エクスポートするデータがありません,No data to export,No hay datos para exportar,没有可导出的数据,
+DLG_CSV_DONE,完了,Done,Completado,完成,
+DLG_CSV_DONE_MSG,"CSVを保存しました:
+{path}
+
+総検出件数: {total} 件","CSV saved:
+{path}
+
+Total detections: {total}","CSV guardado:
+{path}
+
+Total de detecciones: {total}","CSV已保存：
+{path}
+
+总检出数：{total}",
+RES_DANGER,危険,Danger,Peligro,危险,
+RES_WARNING,注意,Warning,Advertencia,注意,
+RES_INFO,情報,Info,Info,信息,
+RES_LIMIT_EXCEEDED,--- 表示上限 ({limit}件) 超過 ---,--- Display limit ({limit}) exceeded ---,--- Límite de visualización ({limit}) superado ---,--- 显示上限（{limit}）已超出 ---,
+RES_SEE_CSV,全件はCSVを参照してください,See CSV for all results,Ver CSV para todos los resultados,请查看CSV获取全部结果,
+DLG_SELECT_FOLDER,スキャンするフォルダを選択,Select folder to scan,Seleccionar carpeta para escanear,选择扫描文件夹,
+DLG_SELECT_FILE,スキャンするファイルを選択,Select file to scan,Seleccionar archivo para escanear,选择扫描文件,
+DLG_SELECT_CSV_DIR,CSV保存先フォルダを選択,Select CSV save folder,Seleccionar carpeta de guardado CSV,选择CSV保存文件夹,
+DLG_SAVE_CSV,glassworm_report_{timestamp}.csv,glassworm_report_{timestamp}.csv,glassworm_report_{timestamp}.csv,glassworm_report_{timestamp}.csv,
+MSG_LANG_SAVED,設定保存: {path},Settings saved: {path},Configuración guardada: {path},设置已保存：{path},
+MSG_LANG_CSV_MISS,言語CSV未検出: {csv},Language CSV not found: {csv},Archivo CSV de idioma no encontrado: {csv},未找到语言CSV文件：{csv},
+HELP_ACTION_LEVEL,対応レベル: {level},Action Level: {level},Nivel de Acción: {level},操作级别：{level},
+HELP_OV_TITLE,検出結果の見方,How to Read Results,Cómo Leer Resultados,如何阅读检测结果,
+HELP_OV_ABOUT_HEAD,このツールについて,About This Tool,Acerca de Esta Herramienta,关于本工具,
+HELP_OV_ABOUT_BODY,"本ツールはUnicode制御文字や同形異字をファイル内から検出します。
+検出=即危険ではなく、検出された場所や種類によって対応が異なります。
+以下の案内を参考に、適切な対応を判断してください。","This tool detects Unicode control characters and homoglyphs in files.
+Detection does not immediately mean danger; response depends on location and type.
+Use the guidance below to determine the appropriate action.","Esta herramienta detecta caracteres de control Unicode y homógrafos en archivos.
+La detección no significa peligro inmediato; la respuesta depende de la ubicación y el tipo.
+Use la guía a continuación para determinar la acción apropiada.","本工具检测文件中的Unicode控制字符和同形字。
+检出不一定意味着危险，应根据位置和类型判断处置方式。
+请参考下方指南确定适当的应对措施。",
+HELP_OV_SEV_HEAD,深刻度の意味,Severity Levels,Niveles de Severidad,严重度级别,
+HELP_OV_SEV_BODY,"[危険]  実際に動作に影響する可能性がある制御文字が検出されました。
+        ただし場所によっては誤検知の場合があります。
+
+[注意]  影響は限定的ですが意図しない文字が含まれています。
+        開発元への確認を推奨します。
+
+[情報]  参考情報です。多くの場合は対応不要です。","[Danger]  A control character that may affect execution was detected.
+           False positives are possible depending on location.
+
+[Warning]  Impact is limited, but unexpected characters are present.
+           Recommend checking with the developer.
+
+[Info]     Reference information. No action required in most cases.","[Peligro]  Se detectó un carácter de control que puede afectar la ejecución.
+           Los falsos positivos son posibles según la ubicación.
+
+[Advertencia]  El impacto es limitado, pero hay caracteres inesperados.
+           Se recomienda verificar con el desarrollador.
+
+[Info]     Información de referencia. Generalmente no se requiere acción.","【危险】  检出了可能影响执行的控制字符。
+           根据位置不同，可能存在误报。
+
+【注意】  影响有限，但存在意外字符。
+           建议与开发者确认。
+
+【信息】  参考信息。通常无需采取行动。",
+HELP_CAT_BIDI_RDATA_TITLE,危険 - 双方向制御文字 [.rdata / .rsrc],Danger - BiDi Control Char [.rdata / .rsrc],Peligro - Carácter de Control BiDi [.rdata / .rsrc],危险 - 双向控制字符 [.rdata / .rsrc],
+HELP_CAT_BIDI_RDATA_SUMM,文字列定数領域に双方向制御文字が混入しています。実際の動作に影響する可能性が最も高い検出です。,A BiDi control character is embedded in the string constant area. Highest-risk detection.,Un carácter de control BiDi está incrustado en el área de constantes de cadena. Detección de mayor riesgo.,双向控制字符嵌入字符串常量区域。最高风险检出。,
+HELP_CAT_BIDI_RDATA_DETAIL,"[*] どんな危険があるか
+  .rdata は文字列定数が格納されるセクションです。
+  ここに双方向制御文字が含まれると:
+  - 認証ロジックの比較文字列が意図と異なるバイト列になっている
+  - UIテキストが右から左に反転して表示される
+
+[*] 具体的なアクション
+  1. 該当ファイルの開発元・配布元を確認する
+  2. 公式サイト以外から入手した場合は削除を検討する
+  3. 開発者の場合: ソースコードを本ツールでスキャンし混入箇所を特定する
+  4. 社内ツールの場合: 開発チームに報告し調査を依頼する
+
+[*] 誤検知の可能性
+  「埋め込みフレームワーク検出」が同時に報告されている場合は
+  PyInstaller等由来の誤検知の可能性があります。","[*] What is the risk?
+  .rdata stores string constants.
+  If BiDi control characters are present:
+  - Auth comparison strings may differ from intended byte sequences
+  - UI text may be rendered right-to-left
+
+[*] Action
+  1. Verify the file source / publisher
+  2. Consider deleting if obtained outside official channels
+  3. If a developer: scan source code with this tool to locate the injection
+  4. If an internal tool: report to the development team
+
+[*] False positive?
+  If 'Embedded Framework Detected' is also reported,
+  this may be a false positive from PyInstaller etc.","[*] ¿Cuál es el riesgo?
+  .rdata almacena constantes de cadena.
+  Si hay caracteres de control BiDi:
+  - Las cadenas de comparación de autenticación pueden diferir
+  - El texto de la UI puede renderizarse de derecha a izquierda
+
+[*] Acción
+  1. Verifique la fuente / editor del archivo
+  2. Considere eliminar si fue obtenido fuera de canales oficiales
+  3. Si es desarrollador: escanee el código fuente con esta herramienta
+  4. Si es herramienta interna: reporte al equipo de desarrollo
+
+[*] ¿Falso positivo?
+  Si también se reporta Framework Incrustado Detectado,
+  puede ser un falso positivo de PyInstaller etc.","[*] 风险是什么？
+  .rdata存储字符串常量。
+  若存在BiDi控制字符：
+  - 认证比较字符串可能与预期字节序列不同
+  - UI文本可能被从右向左渲染
+
+[*] 处置措施
+  1. 验证文件来源/发布者
+  2. 若从非官方渠道获取，考虑删除
+  3. 若为开发者：使用本工具扫描源代码定位注入点
+  4. 若为内部工具：向开发团队报告
+
+[*] 是否为误报？
+  若同时报告了检测到嵌入式框架，
+  可能是PyInstaller等造成的误报。",
+HELP_CAT_BIDI_RDATA_ACTION,要確認,Review Required,Revisión Requerida,需要确认,
+HELP_CAT_BIDI_TEXT_TITLE,情報 - 双方向制御文字 [.text / .reloc / .pdata],Info - BiDi Control Char [.text / .reloc / .pdata],Info - Carácter de Control BiDi [.text / .reloc / .pdata],信息 - 双向控制字符 [.text / .reloc / .pdata],
+HELP_CAT_BIDI_TEXT_SUMM,機械語領域でのバイト値の偶然の一致です。ほぼ誤検知です。,Coincidental byte match in machine code area. Almost certainly a false positive.,Coincidencia accidental en área de código máquina. Casi con certeza un falso positivo.,机器码区域的偶然字节匹配。几乎可以确定是误报。,
+HELP_CAT_BIDI_TEXT_DETAIL,"[*] なぜ検出されるか
+  .text セクションはCPUが実行する機械語命令の領域です。
+  CPUはこのバイト値を文字として解釈せず数値として演算に使います。
+  制御文字のUTF-8バイト列が命令列に偶然含まれることがあります。
+
+[*] 具体的なアクション
+  対応不要です。他のセクションで危険が検出されていなければ
+  このファイルは安全と判断して問題ありません。","[*] Why is it detected?
+  .text contains CPU machine instructions.
+  The CPU treats these bytes as numeric values, not characters.
+  UTF-8 byte sequences of control chars may coincidentally appear.
+
+[*] Action
+  No action required. If no Danger is detected in other sections,
+  the file can be considered safe.","[*] ¿Por qué se detecta?
+  .text contiene instrucciones de CPU.
+  La CPU trata estos bytes como valores numéricos, no como caracteres.
+  Las secuencias de bytes UTF-8 de caracteres de control pueden aparecer por coincidencia.
+
+[*] Acción
+  No se requiere acción. Si no se detecta Peligro en otras secciones,
+  el archivo puede considerarse seguro.","[*] 为什么被检测到？
+  .text包含CPU机器指令。
+  CPU将这些字节视为数值而非字符。
+  控制字符的UTF-8字节序列可能偶然出现。
+
+[*] 处置措施
+  无需采取行动。若其他区域未检出危险，
+  该文件可认为是安全的。",
+HELP_CAT_BIDI_TEXT_ACTION,対応不要,No Action Required,No Se Requiere Acción,无需处理,
+HELP_CAT_BIDI_UNKNOWN_TITLE,注意 - 双方向制御文字 [セクション外/不明],Warning - BiDi Control Char [Outside Section / Unknown],Advertencia - Carácter de Control BiDi [Fuera de Sección / Desconocido],注意 - 双向控制字符 [区段外/未知],
+HELP_CAT_BIDI_UNKNOWN_SUMM,PEセクション外での検出です。フレームワーク由来の場合はほぼ無害です。,Detected outside PE sections. Usually harmless if from an embedded framework.,Detectado fuera de las secciones PE. Generalmente inofensivo si proviene de un framework incrustado.,在PE区段外检出。若来自嵌入式框架通常无害。,
+HELP_CAT_BIDI_UNKNOWN_DETAIL,"[*] 「埋め込みフレームワーク検出」が同時にある場合
+  PyInstaller / Electron 等のフレームワーク由来のデータです。
+  zlib圧縮されたバイナリを文字として解釈した誤検知です。
+  対応不要です。
+
+[*] 「埋め込みフレームワーク検出」がない場合
+  正体不明のデータが付加されている可能性があります。
+  1. ファイルの入手元を確認する
+  2. ウイルス対策ソフトでフルスキャンを実施する
+  3. 公式サイトのハッシュ値と照合する","[*] If 'Embedded Framework Detected' is also present:
+  Data from PyInstaller / Electron etc.
+  False positive from interpreting zlib-compressed binary as text.
+  No action required.
+
+[*] If no 'Embedded Framework Detected':
+  Unknown data may be appended to the file.
+  1. Verify the file source
+  2. Run a full antivirus scan
+  3. Compare hash with the official site","[*] Si también aparece Framework Incrustado Detectado:
+  Datos de PyInstaller / Electron etc.
+  Falso positivo al interpretar binario comprimido zlib como texto.
+  No se requiere acción.
+
+[*] Si no hay Framework Incrustado Detectado:
+  Pueden haberse adjuntado datos desconocidos al archivo.
+  1. Verifique la fuente del archivo
+  2. Ejecute un antivirus completo
+  3. Compare el hash con el sitio oficial","[*] 若同时存在检测到嵌入式框架：
+  来自PyInstaller / Electron等的数据。
+  将zlib压缩二进制解释为文本的误报。
+  无需采取行动。
+
+[*] 若没有检测到嵌入式框架：
+  文件可能被附加了未知数据。
+  1. 验证文件来源
+  2. 进行完整的病毒扫描
+  3. 与官方网站的哈希值比较",
+HELP_CAT_BIDI_UNKNOWN_ACTION,状況確認,Check Situation,Verificar Situación,确认情况,
+HELP_CAT_ZWC_RDATA_TITLE,注意 - ゼロ幅文字 [.rdata / .rsrc],Warning - Zero Width Char [.rdata / .rsrc],Advertencia - Carácter de Ancho Cero [.rdata / .rsrc],注意 - 零宽字符 [.rdata / .rsrc],
+HELP_CAT_ZWC_RDATA_SUMM,文字列定数領域にゼロ幅文字が混入しています。識別子や文字列比較に影響する可能性があります。,A zero-width character is in the string constant area. May affect string comparisons.,Un carácter de ancho cero está en el área de constantes de cadena. Puede afectar comparaciones de cadenas.,字符串常量区域存在零宽字符。可能影响字符串比较。,
+HELP_CAT_ZWC_RDATA_DETAIL,"[*] どんな危険があるか
+  ゼロ幅文字は画面に表示されません。
+  文字列定数に含まれると:
+  - 見た目が同じでも別の文字列として扱われる
+  - 認証比較が意図通りに動作しない
+
+[*] 具体的なアクション
+  1. contextの内容（該当箇所欄）を確認する
+  2. 認証・セキュリティ関連の文字列の場合は開発元に報告する
+  3. U+00AD (SOFT HYPHEN) は正規に使用される場合があります","[*] What is the risk?
+  Zero-width characters are invisible on screen.
+  If present in string constants:
+  - Identical-looking strings may be treated as different
+  - Auth comparisons may not work as intended
+
+[*] Action
+  1. Check the content in the Context column
+  2. Report to developer if it is an auth/security-related string
+  3. U+00AD (SOFT HYPHEN) may be legitimately used","[*] ¿Cuál es el riesgo?
+  Los caracteres de ancho cero son invisibles en pantalla.
+  Si están en constantes de cadena:
+  - Cadenas visualmente idénticas pueden tratarse como diferentes
+  - Las comparaciones de autenticación pueden no funcionar como se esperaba
+
+[*] Acción
+  1. Revise el contenido en la columna Contexto
+  2. Reporte al desarrollador si es una cadena relacionada con auth/seguridad
+  3. U+00AD (GUION SUAVE) puede usarse legítimamente","[*] 风险是什么？
+  零宽字符在屏幕上不可见。
+  若存在于字符串常量中：
+  - 外观相同的字符串可能被视为不同
+  - 认证比较可能无法按预期工作
+
+[*] 处置措施
+  1. 检查上下文列中的内容
+  2. 若为认证/安全相关字符串，向开发者报告
+  3. U+00AD（软连字符）可能是合法使用",
+HELP_CAT_ZWC_RDATA_ACTION,要確認,Review Required,Revisión Requerida,需要确认,
+HELP_CAT_ZWC_TEXT_TITLE,情報 - ゼロ幅文字 [.text / .reloc],Info - Zero Width Char [.text / .reloc],Info - Carácter de Ancho Cero [.text / .reloc],信息 - 零宽字符 [.text / .reloc],
+HELP_CAT_ZWC_TEXT_SUMM,機械語領域でのバイト値の偶然の一致です。誤検知です。,Coincidental byte match in machine code area. False positive.,Coincidencia accidental en área de código máquina. Falso positivo.,机器码区域的偶然字节匹配。误报。,
+HELP_CAT_ZWC_TEXT_DETAIL,"[*] 対応
+  機械語領域のバイト値の偶然の一致です。対応不要です。
+
+[*] 参考
+  U+200B の UTF-8 表現は E2 80 8B (3バイト) です。
+  これが機械語命令列に偶然含まれることがあります。","[*] Action
+  Coincidental byte match in machine code. No action required.
+
+[*] Note
+  U+200B in UTF-8 is E2 80 8B (3 bytes).
+  This may appear by coincidence in machine instruction sequences.","[*] Acción
+  Coincidencia accidental en código máquina. No se requiere acción.
+
+[*] Nota
+  U+200B en UTF-8 es E2 80 8B (3 bytes).
+  Puede aparecer por coincidencia en secuencias de instrucciones de máquina.","[*] 处置措施
+  机器码中的偶然字节匹配。无需采取行动。
+
+[*] 注意
+  U+200B的UTF-8编码为E2 80 8B（3字节）。
+  可能在机器指令序列中偶然出现。",
+HELP_CAT_ZWC_TEXT_ACTION,対応不要,No Action Required,No Se Requiere Acción,无需处理,
+HELP_CAT_HOMOGLYPH_TITLE,情報 - 同形異字候補 (キリル文字/ギリシャ文字),Info - Homoglyph Candidate (Cyrillic/Greek),Info - Candidato a Homógrafo (Cirílico/Griego),信息 - 同形字候选（西里尔/希腊字母）,
+HELP_CAT_HOMOGLYPH_SUMM,ラテン文字に似た別の文字体系の文字が検出されました。ソースコードでの検出は特に注意が必要です。,A character from another script visually similar to Latin was detected. Extra caution needed in source code.,Se detectó un carácter de otro script visualmente similar al Latino. Precaución especial en código fuente.,检出了与拉丁字符外观相似的其他文字字符。在源代码中需特别注意。,
+HELP_CAT_HOMOGLYPH_DETAIL,"[*] どんな危険があるか
+  キリル文字の a(U+0430) はラテン文字の a と
+  見た目がほぼ同じです。これを悪用して:
+  - 変数名が偽装される
+  - 正規の関数と同名に見える偽関数が定義される
+
+[*] ソースコードでの検出
+  特に深刻です。該当行をエディタのHex表示機能で確認し
+  意図しない文字が含まれていないか確認してください。
+
+[*] 具体的なアクション
+  1. 該当行をHex表示で確認する
+  2. 不審な場合は開発元に報告する","[*] What is the risk?
+  Cyrillic 'a' (U+0430) looks almost identical to Latin 'a'.
+  This can be exploited to:
+  - Disguise variable names
+  - Define fake functions with names identical in appearance to legitimate ones
+
+[*] Detection in source code
+  Especially serious. Use your editor's Hex view on the affected line
+  to check for unintended characters.
+
+[*] Action
+  1. Inspect the line in Hex view
+  2. Report to developer if suspicious","[*] ¿Cuál es el riesgo?
+  La a cirílica (U+0430) parece casi idéntica a la a latina.
+  Esto puede explotarse para:
+  - Disfrazar nombres de variables
+  - Definir funciones falsas con nombres idénticos en apariencia
+
+[*] Detección en código fuente
+  Especialmente grave. Use la vista Hex de su editor
+  para verificar caracteres no intencionados.
+
+[*] Acción
+  1. Inspeccione la línea en vista Hex
+  2. Reporte al desarrollador si es sospechoso","[*] 风险是什么？
+  西里尔字母а（U+0430）与拉丁字母a几乎完全相同。
+  这可能被利用来：
+  - 伪装变量名
+  - 定义外观相同但实际不同的虚假函数
+
+[*] 在源代码中的检出
+  尤为严重。请使用编辑器的十六进制视图
+  检查该行是否存在意外字符。
+
+[*] 处置措施
+  1. 在十六进制视图中检查该行
+  2. 若有可疑，向开发者报告",
+HELP_CAT_HOMOGLYPH_ACTION,参考情報,Reference Info,Información de Referencia,参考信息,
+HELP_CAT_FRAMEWORK_TITLE,情報 - 埋め込みフレームワーク検出,Info - Embedded Framework Detected,Info - Framework Incrustado Detectado,信息 - 检测到嵌入式框架,
+HELP_CAT_FRAMEWORK_SUMM,PyInstaller等が検出されました。オーバーレイ領域は自動スキップされています。,PyInstaller or similar detected. The overlay region has been automatically skipped.,Se detectó PyInstaller o similar. La región de superposición fue omitida automáticamente.,检测到PyInstaller等框架。覆盖区域已自动跳过。,
+HELP_CAT_FRAMEWORK_DETAIL,"[*] これは何か
+  PyInstaller / Electron 等のフレームワークは
+  アプリのランタイムやライブラリをexeに埋め込みます。
+  このデータはzlib等で圧縮されており、スキャンすると
+  大量の誤検知が発生するためスキップしています。
+
+[*] 対応
+  この検出は正常な動作を示すものです。対応不要です。
+  他のセクションで危険が検出されていなければ
+  そのファイルは安全と判断して問題ありません。","[*] What is it?
+  Frameworks like PyInstaller / Electron embed the app runtime
+  and libraries into the exe.
+  This data is compressed (zlib etc.) and would cause many false positives,
+  so it is skipped.
+
+[*] Action
+  This detection indicates normal behavior. No action required.
+  If no Danger is detected in other sections, the file can be considered safe.","[*] ¿Qué es?
+  Frameworks como PyInstaller / Electron incrustan el runtime de la app
+  y bibliotecas en el exe.
+  Estos datos están comprimidos (zlib etc.) y causarían muchos falsos positivos,
+  por lo que se omiten.
+
+[*] Acción
+  Esta detección indica comportamiento normal. No se requiere acción.
+  Si no se detecta Peligro en otras secciones, el archivo puede considerarse seguro.","[*] 这是什么？
+  PyInstaller / Electron等框架将应用运行时
+  和库嵌入exe文件中。
+  这些数据经过压缩（zlib等），会产生大量误报，
+  因此被跳过处理。
+
+[*] 处置措施
+  此检出表示正常行为。无需采取行动。
+  若其他区域未检出危险，该文件可认为是安全的。",
+HELP_CAT_FRAMEWORK_ACTION,正常,Normal,Normal,正常,
+HELP_CAT_SOURCE_BIDI_TITLE,危険 - 双方向制御文字 [ソースコード],Danger - BiDi Control Char [Source Code],Peligro - Carácter de Control BiDi [Código Fuente],危险 - 双向控制字符 [源代码],
+HELP_CAT_SOURCE_BIDI_SUMM,ソースコードに双方向制御文字が混入しています。Trojan Source攻撃の典型的な手法です。,A BiDi control character is in source code. A classic Trojan Source attack technique.,Un carácter de control BiDi está en código fuente. Una técnica clásica de ataque Trojan Source.,源代码中存在双向控制字符。这是经典的Trojan Source攻击手法。,
+HELP_CAT_SOURCE_BIDI_DETAIL,"[*] どんな危険があるか (Trojan Source / CVE-2021-42574)
+  双方向制御文字はテキストの表示方向を変える文字です。
+  コードの見た目と実際の実行順序を乖離させることができます。
+
+[*] 具体的なアクション
+  1. 該当ファイルをバージョン管理システムで差分確認
+  2. 該当行をHexエディタで確認し制御文字を削除
+  3. Git等で変更者・変更日時を特定する
+  4. 本番環境へのデプロイを一時停止することを検討する
+
+[*] 再発防止
+  CIパイプラインに本ツールのスキャンを組み込む","[*] What is the risk? (Trojan Source / CVE-2021-42574)
+  BiDi control characters alter text display direction.
+  They can make code appear different from what actually executes.
+
+[*] Action
+  1. Diff the file in your version control system
+  2. Open the line in a hex editor and remove the control char
+  3. Identify who made the change and when using Git etc.
+  4. Consider pausing deployment to production
+
+[*] Prevention
+  Integrate this tool's scan into your CI pipeline","[*] ¿Cuál es el riesgo? (Trojan Source / CVE-2021-42574)
+  Los caracteres de control BiDi alteran la dirección de visualización del texto.
+  Pueden hacer que el código parezca diferente de lo que realmente ejecuta.
+
+[*] Acción
+  1. Haga diff del archivo en su sistema de control de versiones
+  2. Abra la línea en un editor hex y elimine el carácter de control
+  3. Identifique quién hizo el cambio y cuándo usando Git etc.
+  4. Considere pausar el despliegue a producción
+
+[*] Prevención
+  Integre el escaneo de esta herramienta en su pipeline CI","[*] 风险是什么？（Trojan Source / CVE-2021-42574）
+  BiDi控制字符会改变文本显示方向。
+  可以使代码的显示与实际执行内容不同。
+
+[*] 处置措施
+  1. 在版本控制系统中对文件进行diff
+  2. 在十六进制编辑器中打开该行并删除控制字符
+  3. 使用Git等确认是谁在何时进行了更改
+  4. 考虑暂停向生产环境部署
+
+[*] 预防措施
+  将本工具的扫描集成到CI流水线中",
+HELP_CAT_SOURCE_BIDI_ACTION,即対応推奨,Immediate Action Recommended,Acción Inmediata Recomendada,建议立即处置,
+HELP_CAT_SOURCE_ZWC_TITLE,注意 - ゼロ幅文字 [ソースコード],Warning - Zero Width Char [Source Code],Advertencia - Carácter de Ancho Cero [Código Fuente],注意 - 零宽字符 [源代码],
+HELP_CAT_SOURCE_ZWC_SUMM,ソースコードにゼロ幅文字が混入しています。識別子や文字列の偽装に使われる手法です。,A zero-width character is in source code. Used to disguise identifiers or strings.,Un carácter de ancho cero está en código fuente. Usado para disfrazar identificadores o cadenas.,源代码中存在零宽字符。用于伪装标识符或字符串。,
+HELP_CAT_SOURCE_ZWC_DETAIL,"[*] どんな危険があるか
+  ゼロ幅文字はコードエディタで表示されません。
+  同じ名前に見える変数・関数が実は別物になります。
+
+[*] 具体的なアクション
+  1. 該当行をHexエディタで確認する
+  2. VS Code拡張「Highlight Bad Chars」等で可視化する
+  3. 該当コードの変更履歴をGitで確認する
+  4. 意図しない混入の場合は直ちに除去する","[*] What is the risk?
+  Zero-width characters are invisible in code editors.
+  Variables/functions with identical-looking names are actually different.
+
+[*] Action
+  1. Inspect the line in a hex editor
+  2. Use VS Code extension 'Highlight Bad Chars' or similar
+  3. Check the commit history in Git
+  4. Remove immediately if the presence is unintentional","[*] ¿Cuál es el riesgo?
+  Los caracteres de ancho cero son invisibles en editores de código.
+  Variables/funciones con nombres visualmente idénticos son en realidad diferentes.
+
+[*] Acción
+  1. Inspeccione la línea en un editor hex
+  2. Use la extensión de VS Code Highlight Bad Chars o similar
+  3. Revise el historial de commits en Git
+  4. Elimine inmediatamente si la presencia es no intencional","[*] 风险是什么？
+  零宽字符在代码编辑器中不可见。
+  外观相同的变量/函数名实际上是不同的。
+
+[*] 处置措施
+  1. 在十六进制编辑器中检查该行
+  2. 使用VS Code扩展Highlight Bad Chars等工具
+  3. 检查Git提交历史
+  4. 若存在非预期字符，立即删除",
+HELP_CAT_SOURCE_ZWC_ACTION,要対応,Action Required,Se Requiere Acción,需要处置,
+HELP_CC_TITLE,表示予想欄の記号説明 - 制御文字一覧,Symbol Guide - Control Character List,Guía de Símbolos - Lista de Caracteres de Control,符号说明 - 控制字符列表,
+HELP_CC_SUMMARY,表示予想列に表示される [XXX] 記号と、それぞれの制御文字が持つ意味・危険性の説明です。,Explanation of [XXX] symbols in the Predicted column and the risk each control character poses.,Explicación de los símbolos [XXX] en la columna Predicho y el riesgo de cada carácter de control.,说明预测显示列中[XXX]符号的含义及各控制字符的风险。,
+HELP_CC_ACTION,参考情報,Reference Info,Información de Referencia,参考信息,
+HELP_CC_DANGER_LBL,危険度:,Risk:,Riesgo:,风险：,
+HELP_CC_D_MAX,最高,Extreme,Extremo,极高,
+HELP_CC_D_HIGH,高,High,Alto,高,
+HELP_CC_D_MID,中,Medium,Medio,中,
+HELP_CC_D_LOW,低,Low,Bajo,低,
+HELP_CC_RLO_DESC,"テキストの表示方向を強制的に右から左に変更します。
+最も悪用されやすい制御文字で、Trojan Source攻撃の中心的な手法です。
+例: user[RLO] ADMIN は画面上では NIMDA resu と表示されます。
+ソースコードや文字列定数に含まれている場合は即座に調査が必要です。","Forces text direction to right-to-left.
+The most exploited control char; central to Trojan Source attacks.
+Ex: user[RLO] ADMIN appears as NIMDA resu on screen.
+Immediate investigation required if found in source or string constants.","Fuerza la dirección del texto a derecha a izquierda.
+El carácter de control más explotado; central en ataques Trojan Source.
+Ej: usuario[RLO] ADMIN aparece como NIMDA oirausu en pantalla.
+Se requiere investigación inmediata si se encuentra en fuente o constantes de cadena.","强制文本方向为从右向左。
+最常被利用的控制字符；Trojan Source攻击的核心。
+例：user[RLO] ADMIN在屏幕上显示为NIMDA resu。
+若在源代码或字符串常量中发现，需立即调查。",
+HELP_CC_LRO_DESC,"テキストの表示方向を強制的に左から右に変更します。
+右から左に書く言語を含むコードで誤用されることがあります。
+プログラムソースに含まれる場合は意図的な混入の可能性があります。","Forces text direction to left-to-right.
+May be misused in code involving RTL languages.
+Presence in program source suggests intentional insertion.","Fuerza la dirección del texto a izquierda a derecha.
+Puede usarse incorrectamente en código que involucra idiomas RTL.
+Su presencia en fuente de programa sugiere inserción intencional.","强制文本方向为从左向右。
+可能在涉及RTL语言的代码中被滥用。
+在程序源代码中出现，几乎总是有意插入的。",
+HELP_CC_RLE_DESC,"埋め込まれたテキストを右から左方向で表示させます。
+RLOより影響範囲は限定的ですが、コードの見た目と動作を乖離させます。
+終端に[PDF]が対応していない場合は特に注意が必要です。","Renders embedded text right-to-left.
+Less impactful than RLO but can diverge code appearance from behavior.
+Extra caution if not matched by a closing [PDF].","Renderiza el texto incrustado de derecha a izquierda.
+Menos impactante que RLO pero puede divergir la apariencia del código de su comportamiento.
+Precaución extra si no está emparejado con un [PDF] de cierre.","将嵌入文本从右向左渲染。
+影响比RLO小，但可能导致代码外观与行为不一致。
+若没有配对的[PDF]，需格外注意。",
+HELP_CC_LRE_DESC,"埋め込まれたテキストを左から右方向で表示させます。
+多言語対応アプリで正当に使われることもありますが、
+プログラムソースコード内での使用はほぼ意図的な混入です。","Renders embedded text left-to-right.
+May be legitimately used in multilingual apps,
+but presence in program source is almost always intentional insertion.","Renderiza el texto incrustado de izquierda a derecha.
+Puede usarse legítimamente en apps multilingüe,
+pero su presencia en fuente de programa es casi siempre inserción intencional.","将嵌入文本从左向右渲染。
+可能在多语言应用中合法使用，
+但在程序源代码中出现，几乎总是有意插入的。",
+HELP_CC_PDF_DESC,"直前のRLO/LRO/RLE/LREの効果を終了させます。
+単体では無害ですが、RLO/RLEと対になって使われます。
+RLOの後にPDFが続く場合、その間のテキストが完全に反転して表示されます。","Terminates the effect of the preceding RLO/LRO/RLE/LRE.
+Harmless alone, but used paired with RLO/RLE.
+Text between RLO and PDF is fully reversed on screen.","Termina el efecto del RLO/LRO/RLE/LRE precedente.
+Inofensivo solo, pero usado en pareja con RLO/RLE.
+El texto entre RLO y PDF está completamente invertido en pantalla.","终止前面RLO/LRO/RLE/LRE的效果。
+单独使用无害，但与RLO/RLE配对使用。
+RLO和PDF之间的文本在屏幕上完全反转。",
+HELP_CC_RLI_DESC,"周囲のテキストから分離して右から左方向で表示させます。
+Unicode 6.3以降のシステムで動作する比較的新しい制御文字です。
+文字列の一部を反転して表示させるグラスワーム攻撃に使われます。
+バイナリの.rdataセクションで検出された場合は要確認です。","Isolates and renders text right-to-left.
+A newer control char available since Unicode 6.3.
+Used in glassworm attacks to visually reverse parts of strings.
+Review required if detected in a binary .rdata section.","Aísla y renderiza el texto de derecha a izquierda.
+Disponible desde Unicode 6.3.
+Usado en ataques glassworm para invertir visualmente partes de cadenas.
+Se requiere revisión si se detecta en una sección .rdata binaria.","隔离并将文本从右向左渲染。
+Unicode 6.3起可用的较新控制字符。
+在glassworm攻击中用于视觉上反转字符串的部分。
+若在二进制.rdata区域检出，需进行检查。",
+HELP_CC_LRI_DESC,"周囲から分離して左から右方向で表示させます。
+多言語テキストの混在で正当に使われることもありますが、
+プログラムソースでの使用は意図的な混入の可能性があります。","Isolates and renders text left-to-right.
+May be legitimately used with mixed-direction text,
+but presence in program source suggests intentional insertion.","Aísla y renderiza el texto de izquierda a derecha.
+Puede usarse legítimamente con texto de dirección mixta,
+pero su presencia en fuente de programa sugiere inserción intencional.","隔离并将文本从左向右渲染。
+可能在混合方向文本中合法使用，
+但在程序源代码中出现，表明可能是有意插入的。",
+HELP_CC_FSI_DESC,"最初の強い方向性文字に従って方向を自動決定します。
+アラビア語や英語が混在するテキストで使われる場合があります。
+プログラムの文字列定数に含まれる場合は確認が必要です。","Auto-determines direction from the first strong directional character.
+Used in text mixing Arabic and Latin scripts.
+Review required if found in program string constants.","Determina automáticamente la dirección desde el primer carácter fuerte.
+Usado en textos que mezclan escrituras árabe y latina.
+Se requiere revisión si se encuentra en constantes de cadena de programa.","根据第一个强方向字符自动确定方向。
+用于混合阿拉伯语和拉丁语脚本的文本。
+若在程序字符串常量中发现，需进行检查。",
+HELP_CC_PDI_DESC,"直前のRLI/LRI/FSIの効果を終了させます。
+単体では無害で、RLI/LRI/FSIの終端として使われます。
+RLIやFSIと対になって検出された場合は、対応する制御文字を確認してください。","Terminates the effect of the preceding RLI/LRI/FSI.
+Harmless alone; used as the closing marker for RLI/LRI/FSI.
+If paired with RLI or FSI, check the corresponding control character.","Termina el efecto del RLI/LRI/FSI precedente.
+Inofensivo solo; usado como marcador de cierre para RLI/LRI/FSI.
+Si está emparejado con RLI o FSI, revise el carácter de control correspondiente.","终止前面RLI/LRI/FSI的效果。
+单独使用无害；作为RLI/LRI/FSI的关闭标记使用。
+若与RLI或FSI配对，请检查相应的控制字符。",
+HELP_CC_LRM_DESC,"不可視の左から右方向マーカーです。
+多言語テキストの表示方向を調整するために正当に使われることがあります。
+プログラムソース内に多数含まれる場合は確認を推奨します。","An invisible left-to-right direction marker.
+May be legitimately used to adjust display direction in multilingual text.
+Recommend checking if many are found in program source.","Un marcador de dirección izquierda a derecha invisible.
+Puede usarse legítimamente para ajustar la dirección en texto multilingüe.
+Se recomienda verificar si se encuentran muchos en el código fuente.","不可见的从左向右方向标记。
+可能在多语言文本中合法使用，用于调整显示方向。
+若在程序源代码中发现大量此字符，建议进行检查。",
+HELP_CC_RLM_DESC,"不可視の右から左方向マーカーです。
+アラビア語・ヘブライ語を含む多言語アプリで正当に使われることがあります。
+プログラムソース内での使用は意図的な混入の可能性があります。","An invisible right-to-left direction marker.
+May be legitimately used in multilingual apps with Arabic or Hebrew.
+Presence in program source suggests intentional insertion.","Un marcador de dirección derecha a izquierda invisible.
+Puede usarse legítimamente en apps con árabe o hebreo.
+Su presencia en fuente de programa sugiere inserción intencional.","不可见的从右向左方向标记。
+可能在包含阿拉伯语或希伯来语的多语言应用中合法使用。
+在程序源代码中出现，表明可能是有意插入的。",
+HELP_CC_ZWS_DESC,"幅がゼロの不可視スペースです。
+変数名・関数名に挿入することで、見た目が同じでも別の識別子を作れます。
+ソースコード内での使用はほぼ意図的な混入です。","An invisible space with zero width.
+Creates visually identical but distinct identifiers in variable/function names.
+Presence in source code is almost always intentional insertion.","Un espacio invisible de ancho cero.
+Crea identificadores visualmente idénticos pero distintos en nombres de variables/funciones.
+Su presencia en código fuente es casi siempre inserción intencional.","宽度为零的不可见空格。
+在变量/函数名中创建外观相同但实际不同的标识符。
+在源代码中出现，几乎总是有意插入的。",
+HELP_CC_ZWNJ_DESC,"隣接する文字が結合しないようにする不可視文字です。
+アラビア語・ペルシャ語のテキストで正当に使われることがあります。
+プログラムソースコードでの使用は意図的な混入の可能性があります。","Prevents adjacent characters from joining.
+May be legitimately used in Arabic/Persian text.
+Presence in program source code suggests intentional insertion.","Evita que los caracteres adyacentes se unan.
+Puede usarse legítimamente en texto árabe/persa.
+Su presencia en código fuente de programa sugiere inserción intencional.","防止相邻字符连接。
+可能在阿拉伯语/波斯语文本中合法使用。
+在程序源代码中出现，表明可能是有意插入的。",
+HELP_CC_ZWJ_DESC,"隣接する文字を結合させる不可視文字です。
+絵文字の組み合わせ表現で正当に使われます。
+プログラムソースコード内での使用は確認が必要です。","Joins adjacent characters.
+Legitimately used in emoji combination sequences.
+Review required if found in program source code.","Une los caracteres adyacentes.
+Usado legítimamente en secuencias de combinación de emoji.
+Se requiere revisión si se encuentra en código fuente de programa.","连接相邻字符。
+在表情符号组合序列中合法使用。
+若在程序源代码中发现，需进行检查。",
+HELP_CC_BOM_DESC,"ファイル先頭のバイトオーダーマーク（BOM）または不可視スペースです。
+UTF-8ファイルの先頭に付加されることがあり、それ自体は無害です。
+ファイル途中や文字列定数の中に含まれる場合は確認が必要です。","BOM at file start, or an invisible no-break space.
+Harmless at the start of UTF-8 files.
+Review required if found mid-file or inside string constants.","BOM al inicio del archivo, o un espacio de no separación invisible.
+Inofensivo al inicio de archivos UTF-8.
+Se requiere revisión si se encuentra en medio del archivo o dentro de constantes de cadena.","文件开头的BOM，或不可见的不间断空格。
+在UTF-8文件开头无害。
+若在文件中部或字符串常量内发现，需进行检查。",
+HELP_CC_SHY_DESC,"ソフトハイフン。テキストを折り返す位置のヒントとして使われます。
+Webページやドキュメントで正当に使われることがあります。
+プログラムの文字列定数に含まれる場合は影響は限定的です。","Soft hyphen. Hints at where text may be line-wrapped.
+Legitimately used in web pages and documents.
+Impact is limited if found in program string constants.","Guion suave. Indica dónde puede dividirse el texto.
+Usado legítimamente en páginas web y documentos.
+El impacto es limitado si se encuentra en constantes de cadena de programa.","软连字符。提示文本可以在何处换行。
+在网页和文档中合法使用。
+若在程序字符串常量中发现，影响有限。",
+UI_OPT_RDATA_DG,.rdata/.rsrc を情報に格下げ,Downgrade .rdata/.rsrc to Info,Degradar .rdata/.rsrc a Info,将.rdata/.rsrc降级为信息,
+UI_OPT_SIG_CHECK,署名済みファイルを格下げ,Downgrade signed files,Degradar archivos firmados,对已签名文件降级,
+UI_HELP_HOWTO,使い方ガイド,How-To Guide,Guía de Uso,使用指南,
+HELP_HOWTO_TITLE,使い方ガイド,How-To Guide,Guía de Uso,使用指南,
+HELP_HOWTO_INTRO,各項目の名前・設定内容・使い方を説明します。,"Explains each UI element, its settings, and how to use it.","Explica cada elemento de la UI, su configuración y cómo usarlo.",说明各UI元素的名称、设置内容及使用方法。,
+HELP_HOWTO_S1_HEAD,スキャン対象,Scan Target,Objetivo de Escaneo,扫描目标,
+HELP_HOWTO_S1_PATH,スキャンするファイルまたはフォルダのパスを直接入力するか、右のボタンで選択します。,"Enter the path of the file or folder to scan, or use the buttons on the right to browse.","Ingrese la ruta del archivo o carpeta a escanear, o use los botones a la derecha para explorar.",直接输入要扫描的文件或文件夹路径，或使用右侧按钮浏览选择。,
+HELP_HOWTO_S1_FOLDER,フォルダ選択ダイアログを開きます。フォルダを選択すると配下の全ファイルを再帰的にスキャンします。,Opens a folder browser. Selecting a folder will recursively scan all files within it.,Abre un explorador de carpetas. Seleccionar una carpeta escaneará recursivamente todos los archivos en ella.,打开文件夹浏览器。选择文件夹后将递归扫描其中的所有文件。,
+HELP_HOWTO_S1_FILE,ファイル選択ダイアログを開きます。単一ファイルを対象にスキャンします。,Opens a file browser to select a single file to scan.,Abre un explorador de archivos para seleccionar un solo archivo a escanear.,打开文件浏览器以选择单个文件进行扫描。,
+HELP_HOWTO_S1_START,スキャンを開始します。スキャン中は進捗バーが更新され、完了後に結果が表示されます。,Starts the scan. The progress bars update during scanning; results appear when done.,Inicia el escaneo. Las barras de progreso se actualizan durante el escaneo; los resultados aparecen al terminar.,开始扫描。扫描过程中进度条实时更新；完成后显示结果。,
+HELP_HOWTO_S2_HEAD,CSV出力先,CSV Output Folder,Carpeta de Salida CSV,CSV输出文件夹,
+HELP_HOWTO_S2_DIR,スキャン結果のCSVを保存するフォルダを指定します。未設定の場合はスキャン対象と同じ場所に保存されます。スキャン完了後、右のヒントラベルに保存先パスが表示されます。,"Specifies the folder where result CSVs are saved. If empty, the scan target's folder is used. The saved path appears in the hint label after scanning.","Especifica la carpeta donde se guardan los CSV de resultados. Si está vacío, se usa la carpeta del objetivo. La ruta guardada aparece en la etiqueta de pista después del escaneo.",指定保存结果CSV的文件夹。若为空，则使用扫描目标所在文件夹。扫描完成后，保存路径显示在提示标签中。,
+HELP_HOWTO_S2_BTN,CSV保存先のフォルダ選択ダイアログを開きます。,Opens a folder browser to choose the CSV output folder.,Abre un explorador de carpetas para elegir la carpeta de salida CSV.,打开文件夹浏览器以选择CSV输出文件夹。,
+HELP_HOWTO_S3_HEAD,スキャン設定オプション,Scan Options,Opciones de Escaneo,扫描选项,
+HELP_HOWTO_S3_SIZE,このサイズ(MB)を超えるファイルはスキャンをスキップします。大きなバイナリファイルによるメモリ不足を防ぐための上限値です。デフォルトは512MBです。,Files larger than this size (MB) are skipped. Prevents out-of-memory errors on large binaries. Default is 512 MB.,Los archivos más grandes que este tamaño (MB) son omitidos. Previene errores de memoria con binarios grandes. Por defecto es 512 MB.,超过此大小（MB）的文件将被跳过。防止大型二进制文件导致内存不足。默认值为512 MB。,
+HELP_HOWTO_S3_RDATA,チェックすると、バイナリの読み取り専用データ(.rdata)・リソース(.rsrc)セクションの検出を「危険」「注意」から「情報」に格下げします。,"When checked, detections in .rdata/.rsrc sections are downgraded from Danger/Warning to Info. Useful for multilingual apps (Office, etc.) that legitimately contain BiDi chars.","Cuando está marcado, las detecciones en secciones .rdata/.rsrc se degradan de Peligro/Advertencia a Info. Útil para apps multilingüe (Office, etc.) que legítimamente contienen caracteres BiDi.",勾选后，.rdata/.rsrc区域的检出将从危险/注意降级为信息。适用于合法包含BiDi字符的多语言应用（Office等）。,
+HELP_HOWTO_S3_SIG,チェックすると、有効なWindowsデジタル署名(Authenticode)を持つファイルの検出を1段階格下げします(危険→注意、注意→情報)。,"When checked, detections in validly signed files are downgraded one level (Danger→Warning, Warning→Info). Uses PowerShell Get-AuthenticodeSignature; results are cached.","Cuando está marcado, las detecciones en archivos firmados válidamente se degradan un nivel (Peligro a Advertencia, Advertencia a Info). Usa PowerShell Get-AuthenticodeSignature; los resultados se almacenan en caché.",勾选后，具有有效数字签名的文件的检出将降低一个级别（危险到注意，注意到信息）。使用PowerShell Get-AuthenticodeSignature；结果会被缓存。,
+HELP_HOWTO_S4_HEAD,結果フィルタと表示,Result Filter & Display,Filtro y Visualización de Resultados,结果过滤与显示,
+HELP_HOWTO_S4_FILTER,テキストを入力すると、ファイル名・種類・文字名・コードポイントなどでリストをリアルタイムに絞り込みます。,"Type to filter the list in real time by file name, type, character name, code point, etc.","Escriba para filtrar la lista en tiempo real por nombre de archivo, tipo, nombre de carácter, punto de código, etc.",输入文字可按文件名、类型、字符名、码位等实时过滤列表。,
+HELP_HOWTO_S4_SEV,深刻度（すべて / 危険 / 注意 / 情報）でリストをフィルタリングします。,Filter the result list by severity level: All / Danger / Warning / Info.,Filtre la lista de resultados por nivel de severidad: Todos / Peligro / Advertencia / Info.,按严重度级别过滤结果列表：全部 / 危险 / 注意 / 信息。,
+HELP_HOWTO_S4_CLEAR,絞込テキストと深刻度フィルタを同時にリセットして全件表示に戻します。,Resets both the keyword filter and the severity filter to show all results.,Restablece tanto el filtro de palabras clave como el de severidad para mostrar todos los resultados.,同时重置关键词过滤和严重度过滤，显示全部结果。,
+HELP_HOWTO_S4_HASH,結果一覧の「ハッシュ値」列に表示するアルゴリズムをMD5とSHA-256から選択します。既にスキャン済みの結果にも即時反映されます。,Choose between MD5 and SHA-256 for the hash column. Applies immediately to already-scanned results.,Elija entre MD5 y SHA-256 para la columna hash. Se aplica inmediatamente a los resultados ya escaneados.,在MD5和SHA-256之间选择哈希列的算法。立即应用于已扫描的结果。,
+HELP_HOWTO_S5_HEAD,結果一覧,Result List,Lista de Resultados,结果列表,
+HELP_HOWTO_S5_BODY,スキャン結果を一覧表示します。列ヘッダをクリックでソート、行をダブルクリックでヘルプ表示。,"Displays scan results. Click a column header to sort; double-click a row to open its help page.
+
+[Columns]
+  Severity     Danger / Warning / Info
+  Type         Detection category and section name
+  File         Path of the scanned file
+  Location     Byte offset (binary) or line number (source)
+  Code Point   Unicode code point or hex value
+  Char Name    Official Unicode character name
+  Method       UTF-8 / UTF-16LE / Binary analysis
+  Context      Surrounding bytes around the detection
+  Predicted    Estimated visible string in browser/editor
+  Hash         MD5 or SHA-256 file hash","Muestra los resultados del escaneo. Haga clic en el encabezado de columna para ordenar; doble clic en una fila para abrir su página de ayuda.
+
+[Columnas]
+  Severidad      Peligro / Advertencia / Info
+  Tipo           Categoría de detección y nombre de sección
+  Archivo        Ruta del archivo escaneado
+  Ubicación      Desplazamiento de bytes (binario) o número de línea (fuente)
+  Punto de Código  Punto de código Unicode o valor hex
+  Nombre Carácter  Nombre oficial del carácter Unicode
+  Método         UTF-8 / UTF-16LE / Análisis Binario
+  Contexto       Bytes circundantes alrededor de la detección
+  Predicho       Cadena visible estimada en navegador/editor
+  Hash           Hash de archivo MD5 o SHA-256","显示扫描结果。点击列标题可排序；双击行可打开对应帮助页面。
+
+【列说明】
+  严重度       危险 / 注意 / 信息
+  类型         检出分类和区段名
+  文件         扫描文件路径
+  位置         字节偏移量（二进制）或行号（源码）
+  码位         Unicode码位或十六进制值
+  字符名       Unicode官方字符名称
+  解析方法     UTF-8 / UTF-16LE / 二进制解析
+  上下文       检出位置前后的字节
+  预测显示     浏览器/编辑器中的预估显示字符串
+  哈希值       文件的MD5或SHA-256哈希",
+HELP_HOWTO_S6_HEAD,操作ボタン,Action Buttons,Botones de Acción,操作按钮,
+HELP_HOWTO_S6_STOP,進行中のスキャンを中断します。中断後はそれまでに検出された結果が表示されます。,Stops the running scan. Results detected so far are displayed after stopping.,Detiene el escaneo en ejecución. Los resultados detectados hasta ahora se muestran después de detener.,停止正在运行的扫描。停止后显示目前已检出的结果。,
+HELP_HOWTO_S6_CSV,スキャン結果をCSVファイルとして書き出します。「CSV出力先」で設定したフォルダに glassworm_report_YYYYMMDDHHMMSS.csv として保存されます。,Exports scan results as a CSV file. Saved as glassworm_report_YYYYMMDDHHMMSS.csv in the configured CSV output folder.,Exporta los resultados del escaneo como archivo CSV. Se guarda como glassworm_report_YYYYMMDDHHMMSS.csv en la carpeta de salida CSV configurada.,将扫描结果导出为CSV文件。保存为glassworm_report_YYYYMMDDHHMMSS.csv至配置的CSV输出文件夹。,
