@@ -35,6 +35,9 @@ glassworm_handover20260407.md
 # ===== テスト用フォルダ =====
 Test_files/
 
+# ===== 配布用ZIPアーカイブ（リリースページで管理） =====
+*.zip
+
 # ===== OS 生成ファイル =====
 .DS_Store
 Thumbs.db

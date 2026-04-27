@@ -1,10 +1,16 @@
 """
-グラスワーム検出ツール v4.2.0
+グラスワーム検出ツール v4.2.1
+Glassworm Detector v4.2.1
+
+Copyright (c) 2026 cyokobo
+Released under the MIT License.
+https://github.com/cyokobo
+
 ソースコード + Windows バイナリ (exe/dll) 対応版
 メモリ効率改善版 - チャンク読み込み・ファイルサイズ制限・gc対応
 """
 
-APP_VERSION = "v4.2.0"  # バージョン番号 (ここだけ変更すれば全体に反映)
+APP_VERSION = "v4.2.1"  # バージョン番号 (ここだけ変更すれば全体に反映)
 APP_NAME    = "グラスワーム検出ツール"
 
 import tkinter as tk
@@ -1227,6 +1233,7 @@ _DEFAULT_STRINGS = {
     "UI_STOP_BTN":         "スキャン停止",
     "UI_EXPORT_BTN":       "CSVエクスポート",
     # ヘルプ
+    "HELP_COPYRIGHT":      "Copyright (c) 2026 cyokobo  |  MIT License  |  github.com/cyokobo",
     "UI_HELP_BTN":         "? ヘルプ",
     "UI_HELP_CATEGORY":    "カテゴリ選択",
     "UI_HELP_OVERVIEW":    "概要 - 検出結果の見方",
@@ -2138,6 +2145,13 @@ class HelpWindow:
             items.append(("summary", sec["heading"]))
             items.append(("body", sec["body"]))
         self._set_text(items)
+        # 著作権表示を末尾に追加
+        self.text.config(state="normal")
+        self.text.tag_configure("copyright",
+            font=("", 8), foreground="#94a3b8",
+            justify="center", spacing1=20, spacing3=4)
+        self.text.insert("end", "\n" + T("HELP_COPYRIGHT") + "\n", "copyright")
+        self.text.config(state="disabled")
 
     def _show_category(self, cat):
         self.banner_label.config(
@@ -3060,10 +3074,13 @@ class GlasswormApp:
             return self._sig_cache[filepath]
         valid = False
         try:
+            # シングルクォートを '' にエスケープしてPowerShellインジェクションを防ぐ。
+            # -LiteralPath を使用してワイルドカード展開も無効化する。
+            safe_path = filepath.replace("'", "''")
             result = subprocess.run(
                 ["powershell", "-NonInteractive", "-WindowStyle", "Hidden",
                  "-Command",
-                 f"(Get-AuthenticodeSignature -FilePath '{filepath}').Status"],
+                 f"(Get-AuthenticodeSignature -LiteralPath '{safe_path}').Status"],
                 capture_output=True, text=True, timeout=10,
                 creationflags=subprocess.CREATE_NO_WINDOW
             )
@@ -3224,6 +3241,27 @@ def main():
 
     # UIが完全に構築・描画された後に言語を適用
     root.after(50, _apply_saved_lang)
+
+    def _on_closing():
+        """アプリ終了時に一時CSVファイルを削除する。"""
+        import tempfile
+        tmp = tempfile.gettempdir()
+        csv_path = getattr(app, "result_csv_path", None)
+        if csv_path:
+            try:
+                if app.csv_file:
+                    app.csv_file.close()
+                    app.csv_file = None
+            except Exception:
+                pass
+            try:
+                if os.path.isfile(csv_path) and os.path.dirname(csv_path) == tmp:
+                    os.remove(csv_path)
+            except Exception:
+                pass
+        root.destroy()
+
+    root.protocol("WM_DELETE_WINDOW", _on_closing)
 
     # メインループは root (Tk) で回す
     root.mainloop()
